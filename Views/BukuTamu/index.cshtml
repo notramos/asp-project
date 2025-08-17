@@ -1,0 +1,24 @@
+@model IEnumerable<BukuTamu.Models.BukuTamuEntry>
+
+<h2>Daftar Buku Tamu</h2>
+<a href="/BukuTamu/Create" class="btn btn-primary">Tambah</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Nama</th>
+            <th>Email</th>
+            <th>Pesan</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Nama</td>
+                <td>@item.Email</td>
+                <td>@item.Pesan</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,30 @@
+@model BukuTamu.Models.BukuTamuEntry
+
+<h2>Tulis Buku Tamu</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Nama</label>
+        <input asp-for="Nama" class="form-control" />
+        <span asp-validation-for="Nama" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Pesan</label>
+        <textarea asp-for="Pesan" class="form-control"></textarea>
+        <span asp-validation-for="Pesan" class="text-danger"></span>
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-success">Simpan</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
